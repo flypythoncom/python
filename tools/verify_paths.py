@@ -60,17 +60,35 @@ def check_path(path_file: Path) -> list[str]:
             problems.append(f"{name}: module {mid!r} optional must be a boolean")
         if module.get("optional") and modules[0] is module:
             problems.append(f"{name}: optional module {mid!r} cannot be the first step")
+        
         if kind == "course":
             slug = module.get("course", "")
+
+            if not isinstance(slug, str) or not slug.strip():
+                problems.append(
+                    f"{name}: module {mid!r} has invalid course reference"
+                )
+                continue
+
             if not (ROOT / "courses" / slug).is_dir():
-                problems.append(f"{name}: module {mid!r} references missing course {slug!r}")
+                problems.append(
+                    f"{name}: module {mid!r} references missing course {slug!r}"
+                )
         else:
             ref = module.get("ref", "")
+
+            if not isinstance(ref, str) or not ref.strip():
+                problems.append(
+                    f"{name}: module {mid!r} has invalid module reference"
+                )
+                continue
+
             doc = path_dir / ref
             if not doc.exists():
                 problems.append(f"{name}: module {mid!r} references missing {ref!r}")
             elif ref.endswith(".md") and not (path_dir / ref.replace(".md", "_cn.md")).exists():
                 problems.append(f"{name}: module {mid!r} doc {ref!r} has no _cn pair")
+
     return problems
 
 
