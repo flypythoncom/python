@@ -26,6 +26,8 @@ Describe what a row represents and which field contains the order total. Ask you
 
 Each lesson moves from guided work (`task`) to explanation (`reflect`) to independent work (`apply`). Use the same 142-row export for the first six lessons and a different 303-row export for graduation. Keep your practice folder and tell your agent the last lesson and stage when resuming.
 
+For the cleaning reflection, give the size of the drop. For the trend question, subtract the earlier month from the later one and keep the sign. The new store reconciles each counted order to East, South, West or North. The four regions must add up to reported revenue. Decide which records need follow-up before preparing the sheets. Leave the six source fields intact and record notes separately.
+
 ## Running the practice tool
 
 Run from the repository or bundle root using a separate work folder. Python 3.12 is recommended. The first `--install` downloads Excel, image, Word and PowerPoint dependencies from your Python package index. Omit it to copy and verify the ten teaching inputs only. File checks run offline once dependencies are installed. On Windows use the environment's `Scripts/python.exe`.

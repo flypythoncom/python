@@ -5,8 +5,8 @@
     "From orders to a management briefing"
   ],
   "intro": [
-    "六节课用 142 行订单带你从读表做到汇报，毕业时换一家店。每节另有一份独立工作委托。你指挥 Agent 交付文件，网站同步检查结果。",
-    "Work through 142 orders, then graduate on a different store. Each lesson adds a new assignment. You make decisions, your agent prepares files and this page shows the checks."
+    "六节课用 142 行订单带你从读表做到汇报，毕业时换一家店。每节另有一份独立工作委托。你指挥 Agent 交付文件，网页显示 Agent 上报的制作步骤和检查结果。",
+    "Work through 142 orders, then graduate on a different store. Each lesson adds a new assignment. You make decisions. Your agent creates files and reports work steps and check results to this page."
   ],
   "lessons": [
     {
@@ -47,8 +47,8 @@
         "Inspect suspect orders. Decide how to handle duplicates, uncertain amounts and dates. Export kept and excluded rows."
       ],
       "reflect": [
-        "两笔已知订单合计 120 元，第三笔金额空白。把空白当零会让平均客单价少多少元？解释为什么。",
-        "Two known orders total 120. A third is blank. How much would treating it as zero lower the average? Explain why."
+        "两笔已知订单合计 120 元，第三笔金额空白。把空白当零，平均客单价会少多少元？用正数表示少了多少，并解释原因和影响。",
+        "Two orders total 120. A third amount is blank. How much lower would the average be if you counted the blank as zero? Give the size of the drop as a positive number. Explain why it matters."
       ],
       "apply": [
         "财务明天付款。核对 10 条报销，区分真实零元、待核实和重复票据，交逐笔审核 Excel、确认金额与追问清单。",
@@ -93,8 +93,8 @@
         "Specify the comparisons. Create a regional bar chart and a monthly line chart, and reconcile their source totals."
       ],
       "reflect": [
-        "三月 120、一月 90、二月 140。三月环比增减多少？说明为什么不能按金额排序后读趋势。",
-        "March 120, January 90, February 140. Give the signed March change and explain why value sorting misleads."
+        "三月 120 元、一月 90 元、二月 140 元。用三月减二月，变化了多少元？下降请带负号。解释按金额排序为什么会误导人。",
+        "March 120, January 90, February 140. What is March minus February? Use a negative sign for a decrease. Explain why sorting by value can mislead."
       ],
       "apply": [
         "市场部要看半年获客效果。把乱序的两渠道线索与成交汇成月表，画月度转化率折线图，说明最佳月份、整体转化率和下一步。",
@@ -158,12 +158,12 @@
         "Final · New store review"
       ],
       "task": [
-        "换成另一家店的 303 行订单。独立交代分析方案，交付原表、有效及排除明细、两张图、Word、PPT 和项目核对文件。",
-        "Use 303 new orders. Direct the entire analysis and deliver the raw, kept and excluded sheets, two charts, Word, slides and capstone checks."
+        "新店要用 303 行订单和东、南、西、北四个地区对账。每笔计入的收入都要能归到具体地区，四区合计必须等于本期营业额。请交代处理规则和待核实款项的跟进办法。交原表、有效及排除明细、两张图、Word、PPT 和项目核对文件。",
+        "Reconcile 303 orders with four regions (East, South, West and North). Every sale you count must belong to one of them. Their totals must match reported revenue. Decide how to handle exceptions and follow up. Deliver the original, kept and excluded sheets, two charts, Word, slides and capstone checks."
       ],
       "reflect": [
-        "新店有一笔 125.50 元的排除订单获确认。更新后有效笔数和营业额是多少？说明地区缺失的影响，以及哪些文件要同步更新。",
-        "Reinstate one excluded order of 125.50. Give revised count and revenue, the impact of absent regions and the files to update."
+        "假设新店有一笔原先排除的 125.50 元订单，金额、日期和所属地区都已核实，可以计入本期。更新后的有效笔数和营业额是多少？说明地区缺失的影响和哪些文件要同步更新。",
+        "Suppose one excluded order for 125.50 now has a confirmed amount, date and region and belongs in this period. Give the revised count and revenue. Explain the effect of missing regions and which files need updating."
       ],
       "apply": [
         "独立结账。另一家公司给出 24 条流水，含退款、重复、待付和缺失金额。向财务交逐笔 Excel、月度净回款图、Word 对账说明和可编辑汇报 PPT，并说明哪些款项仍需跟进。",

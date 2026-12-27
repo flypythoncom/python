@@ -201,3 +201,50 @@ def test_bundle_runs_outside_checkout_and_excludes_private_or_solution_files(tmp
     assert (tmp_path / "work" / "cases" / "final.csv").read_bytes() == (
         BASE / "cases" / "final.csv"
     ).read_bytes()
+
+
+def test_reconciliation_lessons_state_the_rules_in_both_languages():
+    lessons = json.loads((BASE / "route.json").read_text())["lessons"]
+    for index, absolute, negative, regions in (
+        (0, "正数", "负号", "四个地区"),
+        (1, "positive", "negative", "four regions"),
+    ):
+        assert absolute in lessons[1]["reflect"][index]
+        assert negative in lessons[3]["reflect"][index]
+        assert regions in lessons[-1]["task"][index]
+
+
+def test_capstone_distinguishes_unassigned_sales_from_changed_or_missing_rows():
+    checks = runpy.run_path(str(BASE / "analysis_checks.py"))
+    row, issue = checks["row"], checks["partition_issue"]
+    known = row(["A", "2026-06-01", "East", "Food", "41.0", 2])
+    blank = row(["B", "2026-05-01", "", "Food", "12.34", 1])
+    edited = blank[:2] + ("Pending",) + blank[3:]
+    raw = [known, known, blank]
+    assert known == row(["A", "2026-06-01", "East", "Food", 41, "2"])
+    assert issue(raw, [known, blank], [known]) == "region"
+    assert issue(raw, [known, edited], [known]) == "regionEdited"
+    assert issue(raw, [known, known], [blank]) == "classification"
+    assert issue(raw, [known, edited], []) == "sourceRows"
+    assert issue(raw, [known, blank], [blank]) == "sourceRows"
+    for hint in checks["PARTITION_HINTS"].values():
+        MANIFEST["validate_pair"](list(hint), "partition")
+
+
+@pytest.mark.parametrize(
+    "value",
+    [{"kept": 2, "excluded": 1, "issue": "region"}, {"kept": 2, "excluded": 1}],
+)
+def test_failed_split_never_passes_offline_check(tmp_path, monkeypatch, capsys, value):
+    # Exercise the CLI contract without installing Office dependencies.
+    monkeypatch.setattr(sys, "path", list(sys.path))
+    local = runpy.run_path(str(BASE / "local.py"))
+    monkeypatch.setattr(local["checks"], "check", lambda lesson: value)
+    monkeypatch.setattr(
+        sys, "argv", ["local.py", "check", str(tmp_path), "final", "task"]
+    )
+    monkeypatch.chdir(tmp_path)
+    assert local["main"]() == 1
+    record = json.loads(capsys.readouterr().out.splitlines()[0])
+    assert record["files_ok"] is False
+    assert record["evidence"] == value

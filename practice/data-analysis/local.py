@@ -121,7 +121,11 @@ def main():
                     if stage == "task"
                     else checks.work_case(lesson)
                 )
-                ok = isinstance(value, dict) and set(value) != {"kept", "excluded"}
+                ok = (
+                    isinstance(value, dict)
+                    and "issue" not in value
+                    and set(value) != {"kept", "excluded"}
+                )
             passed &= ok
             print(
                 json.dumps(
