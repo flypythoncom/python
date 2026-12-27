@@ -5,7 +5,7 @@ ifeq ($(and $(wildcard pyproject.toml),$(wildcard tools/validate_catalog.py),$(w
 endif
 
 .DEFAULT_GOAL := help
-.PHONY: help setup check generated-check generate export render manifest registry solutions test verify courses paths lint lock lock-check all
+.PHONY: help setup check generated-check generate export render manifest registry practice solutions test verify courses paths lint lock lock-check all
 
 PYTHON ?= python3
 UV ?= uv
@@ -34,6 +34,7 @@ help:
 	@echo "  make lint       - Run ruff"
 	@echo "  make test       - Run pytest test suite"
 	@echo "  make verify     - Verify all runnable examples"
+	@echo "  make practice   - Refresh the free data analysis practice manifest"
 	@echo "  make courses    - Verify all course folders"
 	@echo "  make paths      - Verify all learning-path contracts"
 	@echo "  make lock       - Re-resolve requirements*.lock.txt from pyproject.toml (keeps existing pins where valid)"
@@ -56,6 +57,7 @@ generated-check:
 	$(PYTHON) tools/build_content_manifest.py --check
 	$(PYTHON) tools/build_solution_hashes.py --check
 	$(PYTHON) -m tools.build_course_registry --check
+	$(PYTHON) -I practice/data-analysis/manifest.py --check
 
 # Keep writers sequential even under make -j: README/manifest checks must not
 # race against a producer. No automatic commit, content-pin update or deploy.
@@ -65,6 +67,7 @@ generate:
 	$(MAKE) manifest
 	$(MAKE) solutions
 	$(MAKE) registry
+	$(MAKE) practice
 
 export:
 	$(PYTHON) tools/export_catalog.py --target both
@@ -74,6 +77,9 @@ render:
 
 manifest:
 	$(PYTHON) tools/build_content_manifest.py
+
+practice:
+	$(PYTHON) -I practice/data-analysis/manifest.py
 
 registry:
 	$(PYTHON) -m tools.build_course_registry

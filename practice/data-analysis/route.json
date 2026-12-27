@@ -1,0 +1,174 @@
+{
+  "id": "data-analysis",
+  "title": [
+    "从第一张订单表到经营汇报",
+    "From orders to a management briefing"
+  ],
+  "intro": [
+    "六节课用 142 行订单带你从读表做到汇报，毕业时换一家店。每节另有一份独立工作委托。你指挥 Agent 交付文件，网页显示 Agent 上报的制作步骤和检查结果。",
+    "Work through 142 orders, then graduate on a different store. Each lesson adds a new assignment. You make decisions. Your agent creates files and reports work steps and check results to this page."
+  ],
+  "lessons": [
+    {
+      "id": "read",
+      "assignment": [
+        "人事 · 两天排班核对",
+        "HR · Shift reconciliation"
+      ],
+      "title": [
+        "读懂订单表",
+        "Read the export"
+      ],
+      "task": [
+        "先让 Agent 给你看表头和几行样本。说清每行代表什么、哪列是订单金额，再保存原样 Excel。",
+        "Inspect headers and samples. Identify the row unit and order amount, then save an unchanged Excel copy."
+      ],
+      "reflect": [
+        "订单已含 5 件共 60 元。若再乘件数，多报多少元？说明判断依据和影响。",
+        "An order totals 60 for five items. How much would multiplying by five overstate revenue? Explain why and its effect."
+      ],
+      "apply": [
+        "人事明早要排班。核对两天班次，区分班次数、每天出勤人数和跨天总人数。交一份带班次明细、工时和排班建议的 Excel 与交接说明。",
+        "HR needs a staffing plan. Reconcile two days of shifts, daily attendance, distinct staff and hours. Deliver an Excel roster and a staffing handoff."
+      ]
+    },
+    {
+      "id": "clean",
+      "assignment": [
+        "财务 · 员工报销审核",
+        "Finance · Expense review"
+      ],
+      "title": [
+        "核对营业额",
+        "Reconcile revenue"
+      ],
+      "task": [
+        "检查可疑订单，告诉 Agent 如何处理重复、无法确认的金额和日期。分别导出有效订单与排除明细。",
+        "Inspect suspect orders. Decide how to handle duplicates, uncertain amounts and dates. Export kept and excluded rows."
+      ],
+      "reflect": [
+        "两笔已知订单合计 120 元，第三笔金额空白。把空白当零，平均客单价会少多少元？用正数表示少了多少，并解释原因和影响。",
+        "Two orders total 120. A third amount is blank. How much lower would the average be if you counted the blank as zero? Give the size of the drop as a positive number. Explain why it matters."
+      ],
+      "apply": [
+        "财务明天付款。核对 10 条报销，区分真实零元、待核实和重复票据，交逐笔审核 Excel、确认金额与追问清单。",
+        "Finance pays tomorrow. Review ten claims including zeroes, unknowns and duplicate receipts. Send the reviewed workbook, confirmed amount and follow-up list."
+      ]
+    },
+    {
+      "id": "audit",
+      "assignment": [
+        "采购 · 供应商付款复核",
+        "Purchasing · Invoice review"
+      ],
+      "title": [
+        "调查异常订单",
+        "Investigate outliers"
+      ],
+      "task": [
+        "找出最大一笔有效订单，决定保留复核还是删除。计算如果重复行也被计入，营业额会多多少。",
+        "Investigate the largest valid order. Decide whether to keep it for review or remove it. Measure duplicate overstatement."
+      ],
+      "reflect": [
+        "两张不同凭证都为 80 元，第二张重复导入两次。全部入账会多算多少元？解释哪些证据支持排除。",
+        "Two distinct receipts are 80 each. The second was imported two additional times. How much is overstated and which evidence justifies exclusion?"
+      ],
+      "apply": [
+        "采购要放款。两家供应商有相同发票号，还有大额、未验收和重复记录。交逐笔付款建议 Excel，列明可付、暂缓和重复金额，并写复核意见。",
+        "Purchasing needs a payment run. Review two vendors with overlapping invoice IDs, large, unreceived and repeated bills. Deliver a workbook with payable, held and duplicate amounts plus an audit note."
+      ]
+    },
+    {
+      "id": "charts",
+      "assignment": [
+        "市场 · 半年获客复盘",
+        "Marketing · Conversion trend"
+      ],
+      "title": [
+        "比较地区和月份",
+        "Compare regions and months"
+      ],
+      "task": [
+        "告诉 Agent 想比较哪些地区、如何按月看变化。做地区柱状图和月度折线图，并核对两张图的数据。",
+        "Specify the comparisons. Create a regional bar chart and a monthly line chart, and reconcile their source totals."
+      ],
+      "reflect": [
+        "三月 120 元、一月 90 元、二月 140 元。用三月减二月，变化了多少元？下降请带负号。解释按金额排序为什么会误导人。",
+        "March 120, January 90, February 140. What is March minus February? Use a negative sign for a decrease. Explain why sorting by value can mislead."
+      ],
+      "apply": [
+        "市场部要看半年获客效果。把乱序的两渠道线索与成交汇成月表，画月度转化率折线图，说明最佳月份、整体转化率和下一步。",
+        "Marketing needs six months of acquisition results. Combine both channels by month. Deliver a workbook, a conversion trend chart and a note with the best month, overall rate and next action."
+      ]
+    },
+    {
+      "id": "report",
+      "assignment": [
+        "店长 · 门店增投决策",
+        "Retail · Store investment"
+      ],
+      "title": [
+        "写一页分析报告",
+        "Write a short report"
+      ],
+      "task": [
+        "用自己的话选一个发现，告诉 Agent 用哪些数字支持它、有哪些限制。写成带图的 Word 报告。",
+        "Choose a finding, supporting figures and a limitation. Make an illustrated Word report."
+      ],
+      "reflect": [
+        "甲店收入 900、成本 850，乙店收入 700、成本 580。利润领先多少元？解释为什么不能只看收入。",
+        "A sold 900 at cost 850, B sold 700 at cost 580. Give the profit gap and explain why revenue alone misleads."
+      ],
+      "apply": [
+        "店长要选增投门店。核对两店四个月的收入、退款和成本。交测算 Excel 和 Word 决策报告，写明比较口径、限制与建议。",
+        "A manager is choosing a store for investment. Reconcile four months of revenue, refunds and costs. Deliver a workbook and Word decision memo with the comparison, limitations and action."
+      ]
+    },
+    {
+      "id": "brief",
+      "assignment": [
+        "客服 · 支援团队选择",
+        "Support · Team allocation"
+      ],
+      "title": [
+        "做可编辑的汇报 PPT",
+        "Present editable slides"
+      ],
+      "task": [
+        "先说老板要决定什么，再安排结论、图表证据和行动建议。让 Agent 做一份可改文字的 PPT。",
+        "Name the decision. Plan the conclusion, chart evidence and next action, then make an editable deck."
+      ],
+      "reflect": [
+        "客服 A 组 100 单超时 15 单，B 组 200 单超时 20 单。两组超时率相差几个百分点？给经理一句建议并说明依据与限制。",
+        "Team A was late on 15 of 100 tickets, B on 20 of 200. Give the gap in percentage points, recommendation, evidence and limitation."
+      ],
+      "apply": [
+        "客服主管只能支援一组。比较四周工单、超时率和重开情况，交汇总 Excel 和可编辑的三页决策 PPT，写清建议、依据和复查计划。",
+        "Support can assist one team. Compare four weeks of tickets, late rates and reopens. Deliver a workbook and editable three-slide deck with recommendation, evidence and review plan."
+      ]
+    },
+    {
+      "id": "final",
+      "assignment": [
+        "财务 · 季度净回款对账",
+        "Finance · Quarterly reconciliation"
+      ],
+      "title": [
+        "毕业项目 · 新店经营复盘",
+        "Final · New store review"
+      ],
+      "task": [
+        "新店要用 303 行订单和东、南、西、北四个地区对账。每笔计入的收入都要能归到具体地区，四区合计必须等于本期营业额。请交代处理规则和待核实款项的跟进办法。交原表、有效及排除明细、两张图、Word、PPT 和项目核对文件。",
+        "Reconcile 303 orders with four regions (East, South, West and North). Every sale you count must belong to one of them. Their totals must match reported revenue. Decide how to handle exceptions and follow up. Deliver the original, kept and excluded sheets, two charts, Word, slides and capstone checks."
+      ],
+      "reflect": [
+        "假设新店有一笔原先排除的 125.50 元订单，金额、日期和所属地区都已核实，可以计入本期。更新后的有效笔数和营业额是多少？说明地区缺失的影响和哪些文件要同步更新。",
+        "Suppose one excluded order for 125.50 now has a confirmed amount, date and region and belongs in this period. Give the revised count and revenue. Explain the effect of missing regions and which files need updating."
+      ],
+      "apply": [
+        "独立结账。另一家公司给出 24 条流水，含退款、重复、待付和缺失金额。向财务交逐笔 Excel、月度净回款图、Word 对账说明和可编辑汇报 PPT，并说明哪些款项仍需跟进。",
+        "Close a different company's quarter from 24 entries with refunds, repeats, pending and missing amounts. Deliver an Excel ledger, monthly net collection chart, Word reconciliation and editable slides. Identify follow-ups."
+      ]
+    }
+  ]
+}

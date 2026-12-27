@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "route": "data-analysis",
+  "files": {
+    "courses/da-eda/requirements.txt": "d10a136dace7f2f63b61417f480167de964fb1be1bb03d4db62de2feaa413f19",
+    "courses/da-eda/scenario/shop-export/transactions.csv": "6b4f88b3166ecb51dc56408f2aef836e258ccda6866e1b1bc7110e869a6db590",
+    "courses/da-eda/starter/eda.py": "4e113692c0cdd41c0a678bf2f086ffad500a53b2dfc35f4eb69593b1150718ed",
+    "courses/da-eda/tests/test_eda.py": "f21602db6c994b2a3d4b21c13fd00bd65d0fef9dc9f1af097ece1751fdee4407",
+    "courses/da-eda/verify.py": "041f79a7b36eb106e4969520d6508293a045ab530b6e74b93eaa403cc072a2d4",
+    "paths/data-analysis/capstone/dataset/orders.csv": "c20e6fb22a049f42ba59a220a1122e7bd77cbf0073863569e8bd96abd319d759",
+    "paths/data-analysis/capstone/verify.py": "5f693567da7ec4682c279fd323023fb71c3216c15a99a2acf3e50f4483e59801",
+    "practice/data-analysis/COACH.md": "23612da7395e74f93679a419c8fc2cd9dc782ef4d73336f9838e4fe715013fb5",
+    "practice/data-analysis/DELIVERABLES.md": "b652de5faf072a82e67a5f2c1ad931a5e3967759d200320a057989863fb35464",
+    "practice/data-analysis/EDA.md": "3b6fef3de0cf5dcf8831707cf1c0e66b54da5ae144d93cc2a5eb51c41af81482",
+    "practice/data-analysis/TEACHING.md": "d7ba99b03f9580b3b901bebbb60db400115e49a1b215911a5dfae497f78f3b76",
+    "practice/data-analysis/analysis_checks.py": "c4b29b9e3c2baf1a93848332721039961de09703d6e136352d0d25658fc5869f",
+    "practice/data-analysis/cases/audit.csv": "5bbbca0d442f239c5d0836b5d54be7192f7c0a9627d3fd8b296d14719d54bdd7",
+    "practice/data-analysis/cases/brief.csv": "a68ff3a09b07c4f894ee5afb8c9010a5d30ea3073fb655fcb5ecaca7a1d4abca",
+    "practice/data-analysis/cases/charts.csv": "a2bfe151971ec09450d1337c4664d2b0a1abeac768895e6ea17217875ae8a7b9",
+    "practice/data-analysis/cases/final.csv": "09859cb502a9302dc1000356935f5b0b327d8b8ec2e7b2504c41285f1cde3a27",
+    "practice/data-analysis/cases/read.csv": "d279dbeb2c2084e01fa215a3f007bccdd9bb7bbaea9181b74d5b696085b18106",
+    "practice/data-analysis/cases/report.csv": "c330d2903226141c1a1e8a2997734d05fca0ac6203e8f93c78ea2e25993cc308",
+    "practice/data-analysis/eda_checks.py": "3d79ef45ded4591ab7b27b46029004597e19ab13d964f95b257a29be9253c1db",
+    "practice/data-analysis/expenses.csv": "7c4456a4d844d3b110ecb1ba398b90660b51ff5068e3660c50f0fedc99342724",
+    "practice/data-analysis/route.json": "a79de6b390da461f3ac229b039d29b03146a0a99371b7095af88df30ba39dbd7",
+    "practice/data-analysis/standalone.json": "ef0b5205e0e2b6592e041fdd2201bbf63e4dc0580fc3c05dafd02c61aa6f7577"
+  }
+}

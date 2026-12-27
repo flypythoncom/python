@@ -8,6 +8,8 @@
 
 真实项目；Agent 负责敲键盘，`verify.py` 决定你什么时候算完成。
 
+**零基础做办公分析**　[跟自己的 Agent 完成七节免费实战](practice/data-analysis/README_cn.md)。从看懂订单、核对报销到交付 Word 和可编辑 PPT，在本地就能练。
+
 > **带客观验证的挑战课程。** 从 [`courses/`](courses/) 挑一个文件夹，把
 > `TASK.md` 中的契约交给你的编码 Agent 去解决，并用 `verify.py` 证明结果——
 > 它会在每个检查点打印一个认领码。想要有人带？`COURSE.md` 仍支持 Agent

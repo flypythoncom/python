@@ -4,6 +4,14 @@ This file records notable catalog-contract and maintenance changes.
 
 ## [Unreleased]
 
+- Clarify the difference between a decrease and a signed change in both
+  languages. State the store's reconciliation rules up front and give
+  targeted feedback on missing regions, changed rows and misclassification.
+
+- Add [data analysis practice](practice/data-analysis/README.md) with seven
+  bilingual projects, independent work assignments, coaching instructions
+  and offline checks. The generated teaching manifest reuses the existing
+  order datasets and capstone verifier. Badge contracts remain unchanged.
 - Add Coach P / 小P老师 guided-learning disclosures and learner confirmation
   rules to all 15 English/Chinese course pairs. This is an editorial change,
   not evidence of a completed in-tool teaching run.

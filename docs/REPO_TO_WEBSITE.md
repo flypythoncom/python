@@ -59,3 +59,11 @@ CHANGELOG. FlyPython.com builds from an exact commit pinned on the website
 side, so `master` can be ahead of what the site serves. A pinned, served
 commit proves release delivery, not learner outcomes or paid demand; the
 website's payment and email operations still have separate acceptance gates.
+
+## Free data analysis practice
+
+[Practice](../practice/data-analysis/README.md) owns the bilingual lesson and assignment text, teaching instructions, public cases, local file checks and an account-free CLI. It builds on the existing order exercise and capstone. It creates no additional badge or claim contract.
+
+Edit the sources here and run `make practice`, then `make check`. The generated `practice/data-analysis/manifest.json` lists the reviewed inputs and SHA-256 digests. Keep the original course files in their own folders. The website imports these files from one content commit, compares shared files to its course bundles and generates the public Skill, downloads and course text. A new public commit takes effect on the website only after its content pin is updated and a build is deployed.
+
+Authentication, online progress, submission transport, grading keys, credits and paid material belong to the website. No learner files, tokens, production data or private answer tables belong here. A local check reports file evidence. It never issues credit.
