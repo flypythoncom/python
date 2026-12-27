@@ -53,8 +53,10 @@ transactions.csv, final/ for orders.csv. Never use real client data.
 6. brief: brief.pptx with >=3 slides, editable text on each. Both Office
    files must state kept count and revenue to two decimals in text (Word
    paragraphs, PPT text boxes), embed both original PNGs as pictures.
-7. final: let learner direct the complete workflow on new data, including
-   handling empty regions. Produce all above except audit.json. Also create
+7. final: first state the store's requirement. Counted revenue must reconcile
+   exactly to East, South, West and North. Ask how to handle a missing region.
+   Keep the six original fields intact and record any follow-up separately.
+   Produce all above except audit.json. Also create
    results.json with rows_total, duplicates_removed, rows_clean, total_revenue,
    avg_order_value, total_quantity, revenue_by_region, top_category,
    first_date, last_date (ISO). Round money to cents. report.md must contain
@@ -70,7 +72,9 @@ transactions.csv, final/ for orders.csv. Never use real client data.
 - 前六节使用 transactions.csv，交到 out/。依次交付保留原表的订单簿、清洗与排除表、
   异常核查记录、区域柱状图和月度折线图及绘图数据、Word 报告、至少三页可编辑 PPT。
   两份文档都需含原图、有效笔数和保留两位小数的营业额。报告写发现、限制和下一步。
-- 毕业换用 orders.csv，交到 final/。由学员独立指挥，包括空地区的处理。
+- 毕业换用 orders.csv，交到 final/。先向学员说明每笔计入收入都要能归属到四区之一，
+  四区合计要与本期营业额一致。让学员决定地区空白时如何对账和跟进。原始六列保持原样，
+  另记跟进说明。
   除异常核查记录外，完成同类交付，另交 results.json 和用于原毕业验收的 report.md。
 - 每次独立委托交到 work/课次标识/。handoff.xlsx 保留原始明细的表头和行序，按约定附
   决定列及无表头的汇总表。handoff.md 至少 60 个字符，用数字列出前两项汇总，交代证据、

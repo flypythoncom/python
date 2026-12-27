@@ -78,6 +78,48 @@ def split(raw):
     return kept, excluded
 
 
+# Fixed codes and tips only. Keep row identities and cell data on this device.
+PARTITION_HINTS = {
+    "region": (
+        "两张表已覆盖原始记录。检查每笔计入的收入能否归到四区之一，四区合计能对上吗？",
+        "All source rows are present. Can each counted sale be assigned to one of the four regions? Check their sum.",
+    ),
+    "regionEdited": (
+        "对比原表中地区为空的订单。填入新标签会改变原始记录。它能归到四区之一吗？",
+        "Compare orders whose region was blank. A new label changes a source field. Can the sale be assigned to one of the four regions?",
+    ),
+    "sourceRows": (
+        "两张明细合起来与原表不一致。按原始六列核对有无漏行、多行或改写。",
+        "The combined sheets differ from the source. Compare all six fields for missing, extra or edited rows.",
+    ),
+    "classification": (
+        "两张表已覆盖原始记录。请核对重复订单、日期和金额的处理规则，再检查分组。",
+        "All source rows are present. Check how you classified duplicates, dates and amounts.",
+    ),
+}
+
+
+def partition_issue(raw, actual, removed):
+    """Explain a failed final split without disclosing a target count or row."""
+    original = Counter(raw)
+    combined = Counter(actual + removed)
+    if original == combined:
+        return "region" if any(not r[2] for r in actual) else "classification"
+    missing = original - combined
+    # Only attribute this to a filled-in blank if the other five fields and
+    # every occurrence reconcile. Real loss or duplication gets a different hint.
+    if missing and all(not r[2] for r in missing):
+
+        def without_region(r):
+            return r[:2] + r[3:]
+
+        if Counter(map(without_region, raw)) == Counter(
+            map(without_region, actual + removed)
+        ):
+            return "regionEdited"
+    return "sourceRows"
+
+
 def chart_files(folder, groups):
     from PIL import Image, ImageChops
 
@@ -177,11 +219,16 @@ def check(lesson):
         actual = sheet(folder / "clean.xlsx", header)
         removed = sheet(folder / "exceptions.xlsx", header)
         if Counter(actual) != Counter(kept) or Counter(removed) != Counter(excluded):
+            totals = dict(kept=len(actual), excluded=len(removed))
+            if final:
+                issue = partition_issue(raw, actual, removed)
+                print(*PARTITION_HINTS[issue], sep=" / ", file=sys.stderr)
+                return {**totals, "issue": issue}
             print(
                 f"Local: {len(actual)} kept, {len(removed)} excluded. Check row identities.",
                 file=sys.stderr,
             )
-            return dict(kept=len(actual), excluded=len(removed))
+            return totals
         groups = {"regions": Counter(), "trend": Counter()}
         categories = Counter()
         for r in kept:
