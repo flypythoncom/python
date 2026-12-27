@@ -1,0 +1,61 @@
+{
+  "title": [
+    "142 行订单，哪些能算进营业额？",
+    "Which of these 142 rows belong in revenue?"
+  ],
+  "intro": [
+    "把任务发给自己的 Codex、Claude Code 或 Cursor。用自己的话指挥它整理订单，解释你的判断，再独立处理一张员工报销表。",
+    "Paste the task into your own Codex, Claude Code or Cursor. Direct the order cleanup, explain your reasoning, then handle employee expenses independently."
+  ],
+  "expenses": [
+    "财务需要已确认的费用台账、待核实清单和重复提交记录。一张票据对应一笔费用，金额单位为元。",
+    "Finance needs a confirmed expense ledger, a review list and a record of repeated submissions. Each receipt represents one expense. Amounts are in CNY."
+  ],
+  "download": [
+    "查看员工报销样表 · 10 行 CSV",
+    "Get the 10-row expense sheet · CSV"
+  ],
+  "samples": [
+    {
+      "id": "O0021",
+      "description": [
+        "相同记录出现 3 次",
+        "3 identical rows"
+      ]
+    },
+    {
+      "id": "O0011 · O0056",
+      "description": [
+        "金额为空或 n/a",
+        "Amount blank or n/a"
+      ]
+    },
+    {
+      "id": "O0081",
+      "description": [
+        "日期为 not-a-date",
+        "Date is not-a-date"
+      ]
+    }
+  ],
+  "assignment": [
+    "这份员工报销表，你会怎么交给财务？",
+    "How would you prepare these expenses for finance?"
+  ],
+  "sampleSize": [
+    "已读入 142 行 · 6 列",
+    "142 rows · 6 columns loaded"
+  ],
+  "task": [
+    "要向同事汇报营业额和订单数，你会让 Agent 怎样处理这些记录？请用自己的话交代工作。",
+    "How should your agent handle these records for an order and revenue report? Give instructions in your own words."
+  ],
+  "reflect": [
+    "请向 Agent 解释，把未知金额记作 0，会怎样影响营业额和订单数？为什么？",
+    "Explain to your agent how recording an unknown amount as zero affects revenue and order count, and why."
+  ],
+  "apply": [
+    "让 Agent 展示原表。接下来由你独立下达处理指令，完成后这里会逐笔核对。",
+    "Ask to see the original sheet. Give your own instructions. Each record will be checked."
+  ]
+}

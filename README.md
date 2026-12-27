@@ -9,6 +9,8 @@
 Real projects; your agent does the typing, `verify.py` decides when you're
 done.
 
+**New to spreadsheets?** [Start a free seven-lesson data analysis practice](practice/data-analysis/README.md) with your agent. Work through orders, expenses, reports and editable slides locally.
+
 > **Challenge courses with objective verification.** Pick a folder from
 > [`courses/`](courses/), solve the contract in `TASK.md` with your coding
 > agent as the tool, and prove it with `verify.py` — which prints a claim
