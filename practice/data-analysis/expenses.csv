@@ -1,0 +1,11 @@
+claim_id,employee,receipt,amount_cny,note
+C101,E01,R361,86.50,Taxi
+C102,E02,R362,,Meals
+C103,E03,R363,0.00,Company paid
+C104,E01,R364,128.00,Train
+C105,E01,R361,86.50,Taxi
+C106,E04,R365,32.80,Stationery
+C107,E02,R366,n/a,Parking
+C108,E05,R367,45.00,Delivery
+C109,E01,R368,128.00,Train
+C110,E04,R369,16.70,Metro
